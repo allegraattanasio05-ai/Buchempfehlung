@@ -1,0 +1,50 @@
+* {
+    box-sizing:border-box ;
+}
+
+header{
+   background-color: darkred;
+   color: white;
+   text-align: center;
+   padding: 66px;
+   height: 40px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main {
+  flex: 75%;
+  display: flex;
+  background-color: rgb(251, 200, 212);
+  color: rgb(131, 5, 11);
+  padding: 10px;
+}
+
+main img {
+  width: 200px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.text {
+  flex: 1;
+}
+
+aside {
+  flex: 25%;
+  background-color: rgb(170, 170, 170);
+  color: black;
+  padding: 10px;
+}
+
+#Bookimg {
+   float: left;
+   margin-right: 40px;
+}
+
+
+.box { display: none; }
+.box.offen { display: block; }

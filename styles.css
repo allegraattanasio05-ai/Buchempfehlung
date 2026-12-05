@@ -1,0 +1,104 @@
+
+* {
+    box-sizing:border-box ;
+}
+
+body  {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: medium;
+    font-weight: 200;
+}
+
+header {
+    text-align: center;
+    padding: 88px;
+  background-image: url("../Img/Startseite.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+  color:white
+}
+
+header h1 {
+    font-size: 40px;
+    color: darkblue;
+}
+
+nav {
+    background-color: darkblue;
+    overflow: hidden;
+}
+
+nav a { 
+    color: white;
+    padding: 14px 20px;
+    text-decoration: ;none 
+    display: block;
+    text-algin: center
+}
+
+nav a:hover {
+    background-color: #dddddd;
+    color:white
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+ 
+aside {
+    flex: 25%;
+    background-color:burlywood ;
+    color: black;
+    padding: 10p;
+}
+
+main {
+    flex: 75%;
+    background-color: beige;
+    color: darkblue;
+}
+
+footer {
+    padding: 20px;
+    background-color: salmon;
+    text-align: center;
+}
+
+.social-links li {
+   display: inline-block;
+   padding: 3px 5px 0 px 0px;
+
+   
+}
+
+.social-links li img {
+    height: 28px;
+    opacity: 0.7;
+}
+
+.social-links li a:hover img {
+    opacity: 1;
+}
+
+@media screen and (max-width; 700px) {
+    .row { 
+        flex-direction: column;
+    }
+}
+
+#soundButton {
+  background-color: rgb(3, 19, 138);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#soundButton:hover {
+  background-color: rgb(105, 89, 177);
+}
