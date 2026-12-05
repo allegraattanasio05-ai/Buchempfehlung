@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+	<head>
+         <meta charset="UTF-8">
+		<title>BuchempfehlungbyAllegra</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="styles/styles.css">
+	</head>
+	<body>
+        <header>
+            <h1>Buchempfehlung von Allegra</h1>
+            <p> Herzlich Willkommen auf meiner Webseite, hier finden sie spannende Buecher zum lesen.
+                Egal ob Fantasy oder Krimi hier 
+                finden sie ihr passendes Buch.
+        
+            </p>
+        </header>
+        <nav>
+             <a href="Krimi.html">Krimi</a>
+             <a href="Fantasy.html">Fantasy</a>
+             <a href="Romantsy.html">Romantsy</a>
+             
+
+            </nav>
+            <div class="row">
+                <main>
+            <h2>Hey ich bin Allegra</h2>
+            <p>Ich lese gerne Bücher und daher dachte ich wäre es doch toll
+                sie euch weiterempfehlen zu können. Damit ihr nicht schlechte Bücher lesen müsst.
+                Viel Spaß euch !!
+        
+            </p>
+               </main>
+            
+            <footer>
+        
+                <ul class="social-links">
+                    <li>
+                   <a href="https://www.linkedin.com/feed/" target="_blank">
+                    <img src="img/LinkdinItem.png">
+                   </a>
+            </li>
+            <li>
+            <a href="https://www.instagram.com/allegra_.atta/" target="_blank">
+                <img src="img/InstaItem.jpeg">
+            </a>
+            </li>
+              
+            </ul>         
+        
+        </footer>
+            <button id="soundButton">Klick mich-> sound on</button>
+
+<script>
+  const button = document.getElementById("soundButton");
+  const ton = new Audio("sound/music.mp3");
+
+  button.addEventListener("click", function () {
+    ton.currentTime = 0;
+    ton.play();
+  });
+</script>
+            
+        
+        
+        
+		
+	</body>
+</html
